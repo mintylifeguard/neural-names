@@ -1,0 +1,586 @@
+{
+  "figures": [
+    {
+      "id": "alan-turing",
+      "name": "Alan Turing",
+      "nickname": "Father of Computer Science",
+      "category": "historical",
+      "era": "1912–1954",
+      "affiliation": ["University of Cambridge", "Bletchley Park", "University of Manchester"],
+      "contributions": [
+        "Invented the Turing Machine — the theoretical foundation of all computers",
+        "Proposed the Turing Test as a measure of machine intelligence (1950)",
+        "Broke the Nazi Enigma code during WWII, saving an estimated 14 million lives"
+      ],
+      "key_concepts": ["Turing Machine", "Turing Test", "computability", "decidability"],
+      "notable_quote": "We can only see a short distance ahead, but we can see plenty there that needs to be done.",
+      "fun_fact": "The Turing Award — computing's equivalent of the Nobel Prize — is named after him. He died at 41, likely by suicide, after being chemically castrated by the UK government for being gay.",
+      "why_it_matters": "Turing defined what computation is. Every computer, every AI model, every piece of software runs on principles he laid out on paper in 1936.",
+      "wikipedia": "Alan_Turing",
+      "connections": [
+        {"id": "john-mccarthy", "name": "John McCarthy", "relationship": "McCarthy's AI work built directly on Turing's theoretical foundations"},
+        {"id": "marvin-minsky", "name": "Marvin Minsky", "relationship": "Minsky cited Turing's foundational papers throughout his career"}
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "john-mccarthy",
+      "name": "John McCarthy",
+      "nickname": "The Man Who Named AI",
+      "category": "historical",
+      "era": "1927–2011",
+      "affiliation": ["Dartmouth College", "MIT", "Stanford University"],
+      "contributions": [
+        "Coined the term 'Artificial Intelligence' at the 1956 Dartmouth Conference",
+        "Invented the Lisp programming language, used in AI research for decades",
+        "Developed the concept of time-sharing operating systems"
+      ],
+      "key_concepts": ["Artificial Intelligence", "Lisp", "time-sharing", "formal reasoning"],
+      "notable_quote": "He who refuses to do arithmetic is doomed to talk nonsense.",
+      "fun_fact": "McCarthy applied for the 1956 Dartmouth Conference grant by promising to solve AI in a single summer. The field is still working on it.",
+      "why_it_matters": "McCarthy gave the field its name and its ambition. Without him, 'AI' might not exist as a unified discipline — it would be scattered across math, psychology, and engineering.",
+      "wikipedia": "John_McCarthy_(computer_scientist)",
+      "connections": [
+        {"id": "alan-turing", "name": "Alan Turing", "relationship": "Built on Turing's theoretical foundations for computation"},
+        {"id": "marvin-minsky", "name": "Marvin Minsky", "relationship": "Co-organized the 1956 Dartmouth Conference, coining the term 'Artificial Intelligence'"}
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "marvin-minsky",
+      "name": "Marvin Minsky",
+      "nickname": "The MIT AI Patriarch",
+      "category": "historical",
+      "era": "1927–2016",
+      "affiliation": ["MIT", "Harvard University"],
+      "contributions": [
+        "Co-founded the MIT AI Lab, one of the world's first AI research centers",
+        "Co-organized the 1956 Dartmouth Conference that launched AI as a field",
+        "Published 'Perceptrons' with Seymour Papert, which critiqued early neural networks and set the field back a decade"
+      ],
+      "key_concepts": ["frames", "Society of Mind", "neural network critique", "symbolic AI"],
+      "notable_quote": "Will robots inherit the earth? Yes, but they will be our children.",
+      "fun_fact": "His 1969 book 'Perceptrons' was so influential that it froze neural network research for over a decade — until Hinton and others proved the critique overstated.",
+      "why_it_matters": "Minsky shaped what questions AI researchers asked for 30 years. His skepticism drove symbolic AI — and his eventual partial vindication by deep learning is a lesson in how science self-corrects.",
+      "wikipedia": "Marvin_Minsky",
+      "connections": [
+        {"id": "john-mccarthy", "name": "John McCarthy", "relationship": "Co-organized the 1956 Dartmouth Conference, the founding event of AI"},
+        {"id": "frank-rosenblatt", "name": "Frank Rosenblatt", "relationship": "Published an influential critique of Rosenblatt's Perceptron, temporarily ending neural network research"},
+        {"id": "alan-turing", "name": "Alan Turing", "relationship": "Minsky's foundational work built on Turing's theoretical framework"}
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "claude-shannon",
+      "name": "Claude Shannon",
+      "nickname": "Father of Information Theory",
+      "category": "historical",
+      "era": "1916–2001",
+      "affiliation": ["Bell Labs", "MIT"],
+      "contributions": [
+        "Founded information theory with his 1948 paper 'A Mathematical Theory of Communication'",
+        "Defined the 'bit' as the fundamental unit of information",
+        "Showed that all communication — text, images, speech — can be represented as binary digits"
+      ],
+      "key_concepts": ["information theory", "entropy", "bits", "channel capacity", "data compression"],
+      "notable_quote": "Information is the resolution of uncertainty.",
+      "fun_fact": "Shannon was famous for riding a unicycle through Bell Labs hallways while juggling. He also built a machine whose only function was to turn itself off.",
+      "why_it_matters": "Every AI model trains on data. Data is stored, transmitted, and compressed using Shannon's mathematical framework. His work is the invisible backbone of the entire digital world.",
+      "wikipedia": "Claude_Shannon",
+      "connections": [
+        {"id": "norbert-wiener", "name": "Norbert Wiener", "relationship": "Parallel founders of information theory and cybernetics, frequently corresponding on shared ideas"},
+        {"id": "alan-turing", "name": "Alan Turing", "relationship": "Corresponded on computability and the mathematics of information during WWII"}
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "norbert-wiener",
+      "name": "Norbert Wiener",
+      "nickname": "Father of Cybernetics",
+      "category": "historical",
+      "era": "1894–1964",
+      "affiliation": ["MIT"],
+      "contributions": [
+        "Founded the field of cybernetics — the study of control and communication in machines and animals",
+        "Wrote 'The Human Use of Human Beings', an early exploration of AI's societal implications",
+        "Pioneered the mathematics of feedback systems used in robotics and control theory"
+      ],
+      "key_concepts": ["cybernetics", "feedback loops", "control theory", "automation"],
+      "notable_quote": "The world of the future will be an ever more demanding struggle against the limitations of our intelligence.",
+      "fun_fact": "Wiener was one of the first scientists to warn publicly about the social risks of automation and AI — in 1950, decades before anyone else was paying attention.",
+      "why_it_matters": "Wiener invented the conceptual vocabulary for how machines interact with the world. Robotics, feedback control, and AI safety debates all trace back to his work.",
+      "wikipedia": "Norbert_Wiener",
+      "connections": [
+        {"id": "claude-shannon", "name": "Claude Shannon", "relationship": "Parallel founders whose work on information and feedback shaped the theoretical basis of AI"}
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "frank-rosenblatt",
+      "name": "Frank Rosenblatt",
+      "nickname": "Inventor of the Perceptron",
+      "category": "historical",
+      "era": "1928–1971",
+      "affiliation": ["Cornell Aeronautical Laboratory", "Cornell University"],
+      "contributions": [
+        "Invented the Perceptron in 1957 — the first machine capable of learning from examples",
+        "Built the Mark I Perceptron, actual hardware that could recognize simple shapes",
+        "Laid the conceptual groundwork for all modern neural networks"
+      ],
+      "key_concepts": ["Perceptron", "supervised learning", "pattern recognition", "neural networks"],
+      "notable_quote": "The perceptron is the first machine which is capable of having an original idea.",
+      "fun_fact": "The New York Times predicted his Perceptron would 'be able to walk, talk, see, write, reproduce itself and be conscious of its existence.' Rosenblatt died in a boating accident at 43, before seeing his ideas vindicated.",
+      "why_it_matters": "The Perceptron is the direct ancestor of every neural network layer in modern AI. ChatGPT and every large language model is made of stacked, evolved versions of his 1957 invention.",
+      "wikipedia": "Frank_Rosenblatt",
+      "connections": [
+        {"id": "marvin-minsky", "name": "Marvin Minsky", "relationship": "Minsky & Papert's 1969 critique of the Perceptron temporarily ended neural network research"},
+        {"id": "geoffrey-hinton", "name": "Geoffrey Hinton", "relationship": "Hinton's neural network renaissance directly vindicated Rosenblatt's original vision"}
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "geoffrey-hinton",
+      "name": "Geoffrey Hinton",
+      "nickname": "Godfather of Deep Learning",
+      "category": "researcher",
+      "era": "1947–present",
+      "affiliation": ["University of Toronto", "Google Brain"],
+      "contributions": [
+        "Pioneered backpropagation — the algorithm that makes training neural networks practical",
+        "Co-invented the Boltzmann machine and dropout regularization",
+        "His student team's AlexNet (2012) won ImageNet and launched the modern AI era"
+      ],
+      "key_concepts": ["backpropagation", "deep learning", "Boltzmann machines", "dropout"],
+      "notable_quote": "I think I made a mistake. I should have been working on this for the past 40 years instead of something else.",
+      "fun_fact": "Hinton quit Google in 2023 to speak freely about AI risks, saying he regretted some of his life's work. He won the Nobel Prize in Physics in 2024.",
+      "why_it_matters": "Without backpropagation, we cannot train deep neural networks. Hinton's work is the core algorithm powering every AI system in use today.",
+      "wikipedia": "Geoffrey_Hinton",
+      "connections": [
+        {"id": "yann-lecun", "name": "Yann LeCun", "relationship": "Co-winner of the 2018 Turing Award for deep learning contributions"},
+        {"id": "yoshua-bengio", "name": "Yoshua Bengio", "relationship": "Co-winner of the 2018 Turing Award for deep learning contributions"},
+        {"id": "ilya-sutskever", "name": "Ilya Sutskever", "relationship": "PhD advisor at U of Toronto — Sutskever was Hinton's student and co-authored AlexNet"},
+        {"id": "frank-rosenblatt", "name": "Frank Rosenblatt", "relationship": "Hinton's neural network work directly vindicated Rosenblatt's Perceptron vision"}
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "yann-lecun",
+      "name": "Yann LeCun",
+      "nickname": "The CNN Pioneer",
+      "category": "researcher",
+      "era": "1960–present",
+      "affiliation": ["AT&T Bell Labs", "New York University", "Meta AI"],
+      "contributions": [
+        "Invented Convolutional Neural Networks (CNNs), the architecture behind all modern image recognition",
+        "Developed MNIST, the handwritten digit dataset used to train countless models",
+        "Leads Meta AI Research, pushing the frontier of self-supervised learning"
+      ],
+      "key_concepts": ["convolutional neural networks", "CNNs", "computer vision", "self-supervised learning"],
+      "notable_quote": "Our intelligence is what makes us human, and AI is an extension of that quality.",
+      "fun_fact": "His CNN was reading 10–20% of all checks in the US in the 1990s — long before AI was a buzzword.",
+      "why_it_matters": "Every app that recognizes your face, reads text in photos, or detects objects uses LeCun's CNN architecture. He brought AI from theory into banking, phones, and daily life.",
+      "wikipedia": "Yann_LeCun",
+      "connections": [
+        {"id": "geoffrey-hinton", "name": "Geoffrey Hinton", "relationship": "Co-winner of the 2018 Turing Award for deep learning contributions"},
+        {"id": "yoshua-bengio", "name": "Yoshua Bengio", "relationship": "Co-winner of the 2018 Turing Award for deep learning contributions"},
+        {"id": "fei-fei-li", "name": "Fei-Fei Li", "relationship": "Li's ImageNet dataset enabled LeCun's ConvNet architecture to achieve landmark results"}
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "yoshua-bengio",
+      "name": "Yoshua Bengio",
+      "nickname": "The Deep Learning Statesman",
+      "category": "researcher",
+      "era": "1964–present",
+      "affiliation": ["Université de Montréal", "Mila AI Institute"],
+      "contributions": [
+        "Pioneered word embeddings and attention mechanisms that led directly to modern language models",
+        "Co-authored the foundational deep learning textbook with Goodfellow and Courville",
+        "Founded Mila, one of the world's top AI research institutes, in Montreal"
+      ],
+      "key_concepts": ["word embeddings", "attention mechanisms", "sequence models", "representation learning"],
+      "notable_quote": "AI is probably the most transformative technology in human history. We need to make sure it goes well.",
+      "fun_fact": "Despite his deep learning breakthroughs, Bengio has become one of AI's most prominent safety advocates, calling for international AI governance treaties.",
+      "why_it_matters": "Bengio's attention mechanism work is the direct precursor to the Transformer architecture — the 'T' in ChatGPT. His research lineage runs through every modern language model.",
+      "wikipedia": "Yoshua_Bengio",
+      "connections": [
+        {"id": "geoffrey-hinton", "name": "Geoffrey Hinton", "relationship": "Co-winner of the 2018 Turing Award for deep learning contributions"},
+        {"id": "yann-lecun", "name": "Yann LeCun", "relationship": "Co-winner of the 2018 Turing Award for deep learning contributions"},
+        {"id": "stuart-russell", "name": "Stuart Russell", "relationship": "Both prominent researcher-advocates calling for AI safety and international regulation"},
+        {"id": "max-tegmark", "name": "Max Tegmark", "relationship": "Bengio signed Tegmark's 2023 open letter calling for a pause on large AI model training"}
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "andrew-ng",
+      "name": "Andrew Ng",
+      "nickname": "AI's Greatest Teacher",
+      "category": "researcher",
+      "era": "1976–present",
+      "affiliation": ["Stanford University", "Google Brain", "Baidu", "Coursera", "AI Fund"],
+      "contributions": [
+        "Co-founded Google Brain, Google's deep learning research division",
+        "Co-founded Coursera, making AI education accessible to millions worldwide",
+        "Led Baidu's AI division, bringing deep learning to China's tech industry"
+      ],
+      "key_concepts": ["machine learning", "neural networks", "AI education", "MLOps"],
+      "notable_quote": "AI is the new electricity.",
+      "fun_fact": "His Machine Learning course on Coursera has been taken by over 4 million people — more than any other AI course in history.",
+      "why_it_matters": "Ng didn't just do AI research — he democratized it. Most working AI engineers today have taken one of his courses. He may be the single biggest reason AI talent exists at the scale it does.",
+      "wikipedia": "Andrew_Ng",
+      "connections": [
+        {"id": "geoffrey-hinton", "name": "Geoffrey Hinton", "relationship": "Fellow pioneer of the deep learning revolution and early Google Brain collaborator"},
+        {"id": "fei-fei-li", "name": "Fei-Fei Li", "relationship": "Stanford AI Lab colleagues, both focused on scaling AI infrastructure and education"}
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "ilya-sutskever",
+      "name": "Ilya Sutskever",
+      "nickname": "The Architect of GPT",
+      "category": "researcher",
+      "era": "1986–present",
+      "affiliation": ["University of Toronto", "Google Brain", "OpenAI", "Safe Superintelligence"],
+      "contributions": [
+        "Co-authored AlexNet with Hinton — the 2012 ImageNet win that launched the modern AI era",
+        "Co-founded OpenAI and served as Chief Scientist",
+        "Led the team that created GPT-2, GPT-3, and GPT-4"
+      ],
+      "key_concepts": ["sequence-to-sequence models", "GPT", "language models", "AI scaling"],
+      "notable_quote": "The models of today are not the models of tomorrow. They will be much more powerful.",
+      "fun_fact": "Sutskever was one of the OpenAI board members who voted to fire Sam Altman in November 2023 — then reversed course days later when Altman was reinstated.",
+      "why_it_matters": "Sutskever is the technical mind behind GPT. The models powering ChatGPT and most of modern AI were built under his scientific leadership at OpenAI.",
+      "wikipedia": "Ilya_Sutskever",
+      "connections": [
+        {"id": "geoffrey-hinton", "name": "Geoffrey Hinton", "relationship": "Hinton was Sutskever's PhD advisor at U of Toronto — co-authored the landmark AlexNet paper"},
+        {"id": "sam-altman", "name": "Sam Altman", "relationship": "Co-founded OpenAI together; briefly at odds during the November 2023 board crisis"},
+        {"id": "greg-brockman", "name": "Greg Brockman", "relationship": "Co-founded OpenAI together"},
+        {"id": "dario-amodei", "name": "Dario Amodei", "relationship": "Worked together at OpenAI before Dario left to co-found Anthropic"}
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "richard-sutton",
+      "name": "Richard Sutton",
+      "nickname": "Father of Reinforcement Learning",
+      "category": "researcher",
+      "era": "1956–present",
+      "affiliation": ["University of Alberta", "DeepMind", "Keen Technologies"],
+      "contributions": [
+        "Co-authored 'Reinforcement Learning: An Introduction', the definitive textbook on the subject",
+        "Pioneered temporal difference learning algorithms used in all modern RL systems",
+        "Wrote 'The Bitter Lesson' — arguing that compute + general methods always beat hand-crafted AI"
+      ],
+      "key_concepts": ["reinforcement learning", "temporal difference learning", "reward functions", "policy gradients"],
+      "notable_quote": "The biggest lesson that can be read from 70 years of AI research is that general methods leveraging computation ultimately win.",
+      "fun_fact": "'The Bitter Lesson' blog post (2019) is one of the most influential short essays in AI — it predicted the scaling era years before GPT-4 proved him right.",
+      "why_it_matters": "RLHF (Reinforcement Learning from Human Feedback) — the technique used to align ChatGPT with human values — is built directly on Sutton's foundational algorithms.",
+      "wikipedia": "Richard_S._Sutton",
+      "connections": [
+        {"id": "demis-hassabis", "name": "Demis Hassabis", "relationship": "DeepMind applied Sutton's RL work to create AlphaGo and AlphaFold"}
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "fei-fei-li",
+      "name": "Fei-Fei Li",
+      "nickname": "The Mind Behind ImageNet",
+      "category": "researcher",
+      "era": "1976–present",
+      "affiliation": ["Stanford University", "Google Cloud", "World Labs"],
+      "contributions": [
+        "Created ImageNet — the massive image dataset that enabled the 2012 deep learning breakthrough",
+        "Led Stanford's AI Lab and co-founded the Stanford Human-Centered AI Institute",
+        "Served as Chief Scientist of AI/ML at Google Cloud"
+      ],
+      "key_concepts": ["computer vision", "ImageNet", "human-centered AI", "spatial intelligence"],
+      "notable_quote": "There is no AI without IA — intelligence augmentation.",
+      "fun_fact": "ImageNet took Li and her team 2 years and 49,000 crowd workers to label 14 million images. That dataset unlocked the entire modern AI era.",
+      "why_it_matters": "Without ImageNet, there is no AlexNet. Without AlexNet, the deep learning revolution is delayed by years or a decade. Li's dataset was the fuel that lit the fire.",
+      "wikipedia": "Fei-Fei_Li",
+      "connections": [
+        {"id": "andrew-ng", "name": "Andrew Ng", "relationship": "Stanford AI Lab colleagues, both focused on AI infrastructure and scale"},
+        {"id": "yann-lecun", "name": "Yann LeCun", "relationship": "ImageNet dataset enabled LeCun's ConvNet architecture to achieve landmark results"},
+        {"id": "geoffrey-hinton", "name": "Geoffrey Hinton", "relationship": "ImageNet competition (2012) is where Hinton's AlexNet made history and launched modern AI"}
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "demis-hassabis",
+      "name": "Demis Hassabis",
+      "nickname": "The AlphaFold Architect",
+      "category": "industry",
+      "era": "1976–present",
+      "affiliation": ["DeepMind", "Google DeepMind"],
+      "contributions": [
+        "Co-founded DeepMind, acquired by Google for $650M in 2014",
+        "Led development of AlphaGo, which beat the world Go champion in 2016",
+        "Created AlphaFold, which solved the 50-year protein folding problem"
+      ],
+      "key_concepts": ["reinforcement learning", "game-playing AI", "protein folding", "scientific AI"],
+      "notable_quote": "I think AI is perhaps the most transformative technology that humanity has developed, ever.",
+      "fun_fact": "Hassabis was a chess master at 13, a video game designer at 17, and holds a PhD in neuroscience. He designed the AI in the game Theme Hospital.",
+      "why_it_matters": "AlphaFold solved protein folding — a problem biologists worked on for 50 years. It's the clearest example so far of AI achieving a genuinely scientific breakthrough rather than just a commercial one.",
+      "wikipedia": "Demis_Hassabis",
+      "connections": [
+        {"id": "mustafa-suleyman", "name": "Mustafa Suleyman", "relationship": "Co-founded DeepMind together as childhood friends from North London"},
+        {"id": "richard-sutton", "name": "Richard Sutton", "relationship": "DeepMind built AlphaGo on Sutton's foundational reinforcement learning research"}
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "sam-altman",
+      "name": "Sam Altman",
+      "nickname": "The Face of the AI Era",
+      "category": "industry",
+      "era": "1985–present",
+      "affiliation": ["Y Combinator", "OpenAI"],
+      "contributions": [
+        "CEO of OpenAI, overseeing the release of GPT-4 and ChatGPT",
+        "Led OpenAI's partnership with Microsoft, securing billions in investment",
+        "Previously President of Y Combinator, the world's most influential startup accelerator"
+      ],
+      "key_concepts": ["AI deployment", "AI policy", "startup ecosystem", "AI commercialization"],
+      "notable_quote": "AI will be the most transformative technology in human history, moving faster than people expect.",
+      "fun_fact": "In November 2023, Altman was fired by the OpenAI board on a Friday, then reinstated 5 days later after nearly the entire company threatened to quit and follow him.",
+      "why_it_matters": "Altman made AI a household conversation by shipping ChatGPT to 100 million users in 2 months. He changed what the public expects AI to be — and how fast.",
+      "wikipedia": "Sam_Altman",
+      "connections": [
+        {"id": "ilya-sutskever", "name": "Ilya Sutskever", "relationship": "Co-founded OpenAI; Sutskever voted to remove Altman in 2023 before reversing course"},
+        {"id": "greg-brockman", "name": "Greg Brockman", "relationship": "Co-founded OpenAI together"},
+        {"id": "dario-amodei", "name": "Dario Amodei", "relationship": "Dario was OpenAI VP before leaving to found rival lab Anthropic"}
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "jensen-huang",
+      "name": "Jensen Huang",
+      "nickname": "The AI Hardware King",
+      "category": "industry",
+      "era": "1963–present",
+      "affiliation": ["NVIDIA"],
+      "contributions": [
+        "Founded NVIDIA in 1993 and led it from gaming GPUs to the dominant AI chip company",
+        "NVIDIA's H100 GPU is the hardware that runs virtually all large AI model training",
+        "His CUDA platform became the standard software layer for AI computation"
+      ],
+      "key_concepts": ["GPUs", "CUDA", "parallel computing", "AI hardware", "data centers"],
+      "notable_quote": "Software is eating the world, but AI is going to eat software.",
+      "fun_fact": "NVIDIA's market cap exceeded $3 trillion in 2024, briefly making it the most valuable company in the world — all because chips built for video games turned out to be ideal for training neural networks.",
+      "why_it_matters": "AI is compute. Huang bet the company on GPU computing before anyone else saw it coming. Without NVIDIA chips, large model training as we know it simply doesn't happen.",
+      "wikipedia": "Jensen_Huang",
+      "connections": [
+        {"id": "geoffrey-hinton", "name": "Geoffrey Hinton", "relationship": "Hinton's 2012 AlexNet breakthrough ran on NVIDIA GPUs, proving their value for AI training"},
+        {"id": "sam-altman", "name": "Sam Altman", "relationship": "NVIDIA is OpenAI's primary hardware supplier — a deeply interdependent relationship"}
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "dario-amodei",
+      "name": "Dario Amodei",
+      "nickname": "The AI Safety CEO",
+      "category": "industry",
+      "era": "1983–present",
+      "affiliation": ["OpenAI", "Anthropic"],
+      "contributions": [
+        "Co-founded Anthropic in 2021 after leaving OpenAI over safety concerns",
+        "Led development of Claude and Anthropic's Constitutional AI alignment method",
+        "Pioneered the Responsible Scaling Policy framework for safe AI development"
+      ],
+      "key_concepts": ["AI safety", "Constitutional AI", "responsible scaling", "alignment"],
+      "notable_quote": "We believe we may be building one of the most transformative and potentially dangerous technologies in human history.",
+      "fun_fact": "Anthropic's foundational research introduced 'Constitutional AI' — training models using a written set of principles rather than purely human ratings of every response.",
+      "why_it_matters": "Amodei represents a generation of AI builders who take existential risk seriously while still building frontier systems. Anthropic's safety-first approach is actively shaping industry norms.",
+      "wikipedia": "Dario_Amodei",
+      "connections": [
+        {"id": "daniela-amodei", "name": "Daniela Amodei", "relationship": "Co-founded Anthropic together — they are siblings"},
+        {"id": "sam-altman", "name": "Sam Altman", "relationship": "Former OpenAI colleague; now leads a directly competing AI lab"},
+        {"id": "ilya-sutskever", "name": "Ilya Sutskever", "relationship": "Worked together at OpenAI before Dario left to co-found Anthropic"}
+      ],
+      "difficulty": 1
+    },
+    {
+      "id": "daniela-amodei",
+      "name": "Daniela Amodei",
+      "nickname": "The Operator Behind Anthropic",
+      "category": "industry",
+      "era": "1984–present",
+      "affiliation": ["Stripe", "OpenAI", "Anthropic"],
+      "contributions": [
+        "Co-founded Anthropic with her brother Dario, serving as President",
+        "Built Anthropic's business operations, partnerships, and go-to-market strategy",
+        "Previously VP of Operations at OpenAI and at Stripe"
+      ],
+      "key_concepts": ["AI company operations", "enterprise AI", "responsible deployment", "AI partnerships"],
+      "notable_quote": "The goal is to build AI that is safe and beneficial — and to show those things aren't in conflict.",
+      "fun_fact": "While Dario is often the public face of Anthropic's safety research, Daniela built the operational infrastructure that turned a research lab into a viable company raising billions.",
+      "why_it_matters": "AI labs need more than brilliant researchers — they need brilliant operators. Daniela ensures Anthropic's safety ambitions translate into a functioning, funded business.",
+      "wikipedia": "Daniela_Amodei",
+      "connections": [
+        {"id": "dario-amodei", "name": "Dario Amodei", "relationship": "Co-founded Anthropic together — they are siblings"}
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "greg-brockman",
+      "name": "Greg Brockman",
+      "nickname": "OpenAI's Builder",
+      "category": "industry",
+      "era": "1988–present",
+      "affiliation": ["Stripe", "OpenAI"],
+      "contributions": [
+        "Co-founded OpenAI and served as President and CTO",
+        "Built OpenAI's technical infrastructure, API platform, and developer ecosystem",
+        "Previously CTO of Stripe, one of the most influential fintech companies"
+      ],
+      "key_concepts": ["AI infrastructure", "developer APIs", "technical leadership", "AI deployment"],
+      "notable_quote": "The goal is to build AGI that benefits all of humanity.",
+      "fun_fact": "Brockman resigned from OpenAI in August 2024 to take an extended sabbatical, then returned months later. He resigned again during the Altman board crisis.",
+      "why_it_matters": "The OpenAI API — the gateway that lets developers build on GPT — was largely Brockman's creation. Most AI products you use today are built on infrastructure he designed.",
+      "wikipedia": "Greg_Brockman",
+      "connections": [
+        {"id": "sam-altman", "name": "Sam Altman", "relationship": "Co-founded OpenAI together"},
+        {"id": "ilya-sutskever", "name": "Ilya Sutskever", "relationship": "Co-founded OpenAI together"}
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "mustafa-suleyman",
+      "name": "Mustafa Suleyman",
+      "nickname": "DeepMind's Co-Founder",
+      "category": "industry",
+      "era": "1984–present",
+      "affiliation": ["DeepMind", "Inflection AI", "Microsoft AI"],
+      "contributions": [
+        "Co-founded DeepMind, leading its applied AI division before Google acquisition",
+        "Founded Inflection AI, creating Pi — an early personal AI assistant",
+        "Became CEO of Microsoft AI in 2024, overseeing Copilot and consumer AI products"
+      ],
+      "key_concepts": ["applied AI", "personal AI assistants", "AI products", "AI at scale"],
+      "notable_quote": "AI is going to be the most powerful force for social change in history.",
+      "fun_fact": "Suleyman grew up in the same North London neighborhood as Demis Hassabis — two childhood friends who went on to co-found one of the world's most important AI labs.",
+      "why_it_matters": "Suleyman bridges the gap between AI research and mass-market products. He's now responsible for AI in Microsoft's products, which reach over a billion users.",
+      "wikipedia": "Mustafa_Suleyman",
+      "connections": [
+        {"id": "demis-hassabis", "name": "Demis Hassabis", "relationship": "Co-founded DeepMind together as childhood friends from North London"}
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "stuart-russell",
+      "name": "Stuart Russell",
+      "nickname": "AI Safety's Most Prominent Scientist",
+      "category": "policy",
+      "era": "1962–present",
+      "affiliation": ["UC Berkeley", "Centre for Human-Compatible AI"],
+      "contributions": [
+        "Co-authored 'Artificial Intelligence: A Modern Approach' — the most widely used AI textbook in the world",
+        "Founded the Center for Human-Compatible AI (CHAI) at UC Berkeley",
+        "Proposed 'assistance games' as a rigorous framework for building AI that defers to human preferences"
+      ],
+      "key_concepts": ["AI alignment", "human-compatible AI", "assistance games", "AI safety", "AIMA textbook"],
+      "notable_quote": "Success in creating AI would be the biggest event in human history. Unfortunately, it might also be the last.",
+      "fun_fact": "The AIMA textbook has been translated into 13 languages and used in over 1,400 universities worldwide. Russell trained a generation of AI researchers who are now building the systems he worries about.",
+      "why_it_matters": "Russell trained a generation of AI researchers via his textbook, then pivoted to ensuring those researchers don't accidentally create catastrophic systems. His alignment framework is one of the field's most rigorous.",
+      "wikipedia": "Stuart_J._Russell",
+      "connections": [
+        {"id": "nick-bostrom", "name": "Nick Bostrom", "relationship": "Both prominent voices on AI existential risk, approaching it from computer science and philosophy respectively"},
+        {"id": "max-tegmark", "name": "Max Tegmark", "relationship": "Co-signed open letters on AI safety; both closely affiliated with the Future of Life Institute"},
+        {"id": "yoshua-bengio", "name": "Yoshua Bengio", "relationship": "Both prominent researchers who became leading AI safety advocates"}
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "timnit-gebru",
+      "name": "Timnit Gebru",
+      "nickname": "AI Ethics's Loudest Voice",
+      "category": "policy",
+      "era": "1983–present",
+      "affiliation": ["Apple", "Microsoft Research", "Google Brain", "DAIR Institute"],
+      "contributions": [
+        "Co-authored 'Gender Shades', exposing racial and gender bias in commercial facial recognition systems",
+        "Co-authored 'Stochastic Parrots', a landmark critique of large language model risks",
+        "Founded the DAIR (Distributed AI Research) Institute after being dismissed from Google"
+      ],
+      "key_concepts": ["algorithmic bias", "facial recognition bias", "AI ethics", "language model risks"],
+      "notable_quote": "I'm a scientist doing my job. My job is to point out when things are harmful.",
+      "fun_fact": "Gebru's dismissal from Google in 2020 over the Stochastic Parrots paper became one of the most publicized events in AI ethics history, sparking a global debate about corporate control of AI research.",
+      "why_it_matters": "Gebru forced the AI industry to confront the fact that biased training data produces biased, harmful systems. Her work directly influenced how companies now audit and document their models.",
+      "wikipedia": "Timnit_Gebru",
+      "connections": [
+        {"id": "joy-buolamwini", "name": "Joy Buolamwini", "relationship": "Collaborated on foundational AI bias research; both lead prominent AI ethics organizations"}
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "joy-buolamwini",
+      "name": "Joy Buolamwini",
+      "nickname": "The Poet of Code",
+      "category": "policy",
+      "era": "1989–present",
+      "affiliation": ["MIT Media Lab", "Algorithmic Justice League"],
+      "contributions": [
+        "Founded the Algorithmic Justice League to challenge bias in AI systems",
+        "Demonstrated that IBM, Microsoft, and Amazon facial recognition systems failed dramatically on dark-skinned women",
+        "Published 'Unmasking AI', a memoir-manifesto on algorithmic discrimination"
+      ],
+      "key_concepts": ["algorithmic bias", "facial recognition", "AI justice", "inclusive AI"],
+      "notable_quote": "If you have not seen the harm, you have not looked.",
+      "fun_fact": "Buolamwini discovered facial recognition bias when a system literally couldn't detect her face unless she wore a white mask. She was invisible to the AI.",
+      "why_it_matters": "Her research triggered congressional hearings, prompted Amazon and IBM to halt sales of facial recognition to police, and proved that AI bias has immediate, real-world consequences — not just theoretical ones.",
+      "wikipedia": "Joy_Buolamwini",
+      "connections": [
+        {"id": "timnit-gebru", "name": "Timnit Gebru", "relationship": "Collaborated on foundational AI bias research; both lead prominent AI ethics organizations"}
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "nick-bostrom",
+      "name": "Nick Bostrom",
+      "nickname": "The Superintelligence Philosopher",
+      "category": "policy",
+      "era": "1973–present",
+      "affiliation": ["Oxford University", "Future of Humanity Institute"],
+      "contributions": [
+        "Wrote 'Superintelligence: Paths, Dangers, Strategies' (2014), the book that launched mainstream AI safety discourse",
+        "Founded the Future of Humanity Institute at Oxford",
+        "Popularized the 'simulation hypothesis' and existential risk frameworks"
+      ],
+      "key_concepts": ["superintelligence", "existential risk", "AI alignment", "orthogonality thesis", "simulation hypothesis"],
+      "notable_quote": "Before the prospect of an intelligence explosion, we humans are like small children playing with a bomb.",
+      "fun_fact": "His 2014 book became required reading inside OpenAI, DeepMind, and the AI safety community — Elon Musk called it 'worth reading' and sent copies to friends.",
+      "why_it_matters": "Bostrom made existential AI risk a serious intellectual topic rather than science fiction. His frameworks directly shaped how Anthropic and OpenAI think about long-term catastrophic risk.",
+      "wikipedia": "Nick_Bostrom",
+      "connections": [
+        {"id": "stuart-russell", "name": "Stuart Russell", "relationship": "Both prominent voices on AI existential risk, from philosophy and computer science respectively"},
+        {"id": "max-tegmark", "name": "Max Tegmark", "relationship": "Both co-signed AI safety initiatives and share deep concern about superintelligent AI risk"}
+      ],
+      "difficulty": 2
+    },
+    {
+      "id": "max-tegmark",
+      "name": "Max Tegmark",
+      "nickname": "The Physicist of AI Risk",
+      "category": "policy",
+      "era": "1967–present",
+      "affiliation": ["MIT", "Future of Life Institute"],
+      "contributions": [
+        "Co-founded the Future of Life Institute, which funds AI safety research globally",
+        "Wrote 'Life 3.0: Being Human in the Age of Artificial Intelligence'",
+        "Organized the 2023 open letter calling for a 6-month pause on large AI training (signed by 30,000+ people)"
+      ],
+      "key_concepts": ["existential risk", "AI governance", "beneficial AI", "AI policy"],
+      "notable_quote": "The real risk with AGI isn't malice but competence — a superintelligent AI will be very good at achieving its goals, whatever they are.",
+      "fun_fact": "The 2023 open letter Tegmark co-organized — calling for an AI training pause — was signed by Elon Musk, Steve Wozniak, Yoshua Bengio, and 30,000+ others. It was largely ignored by AI labs.",
+      "why_it_matters": "Tegmark channels a physicist's rigor into AI risk. The Future of Life Institute distributes millions in grants to alignment researchers who might otherwise have no funding.",
+      "wikipedia": "Max_Tegmark",
+      "connections": [
+        {"id": "stuart-russell", "name": "Stuart Russell", "relationship": "Co-signed open letters on AI safety; both central to the Future of Life Institute network"},
+        {"id": "nick-bostrom", "name": "Nick Bostrom", "relationship": "Both co-signed AI safety initiatives and share concern about superintelligent AI risk"},
+        {"id": "yoshua-bengio", "name": "Yoshua Bengio", "relationship": "Bengio signed Tegmark's 2023 open letter calling for a pause on large AI training"}
+      ],
+      "difficulty": 2
+    }
+  ]
+}

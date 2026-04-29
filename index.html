@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <!--
+    "viewport" makes the page look right on phones.
+    Without this, mobile browsers zoom out and show a tiny desktop layout.
+  -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neural Names</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header>
+    <h1>Neural Names</h1>
+    <p class="tagline">Learn the people who built AI</p>
+  </header>
+
+  <!-- ========== FILTER BAR ========== -->
+  <!--
+    These buttons let you show only one category at a time.
+    Each button has a "data-category" attribute that JavaScript reads
+    to know which figures to display.
+  -->
+  <nav class="filters" role="group" aria-label="Filter by category">
+    <button class="filter-btn active" data-category="all">
+      All <span class="count" id="count-all"></span>
+    </button>
+    <button class="filter-btn" data-category="historical">
+      Historical <span class="count" id="count-historical"></span>
+    </button>
+    <button class="filter-btn" data-category="researcher">
+      Researchers <span class="count" id="count-researcher"></span>
+    </button>
+    <button class="filter-btn" data-category="industry">
+      Industry <span class="count" id="count-industry"></span>
+    </button>
+    <button class="filter-btn" data-category="policy">
+      Policy &amp; Ethics <span class="count" id="count-policy"></span>
+    </button>
+  </nav>
+
+  <!-- ========== MAIN CARD GRID ========== -->
+  <!--
+    This div starts empty. JavaScript will fill it with figure cards
+    after it loads the data from figures.json.
+  -->
+  <main>
+    <div class="card-grid" id="card-grid">
+      <!-- Cards are injected here by app.js -->
+    </div>
+  </main>
+
+  <!-- ========== DETAIL PANEL ========== -->
+  <!--
+    The overlay darkens the background when the panel is open.
+    The detail-panel slides in from the right when you click a card.
+    Both start hidden and are shown by JavaScript.
+  -->
+  <div class="overlay" id="overlay"></div>
+
+  <aside class="detail-panel" id="detail-panel" aria-label="Figure detail">
+    <button class="close-btn" id="close-btn" aria-label="Close">&#x2715;</button>
+    <div id="detail-content">
+      <!-- Filled in by app.js when a card is clicked -->
+    </div>
+  </aside>
+
+  <!--
+    We load app.js at the bottom of the body (not the top) so that
+    the HTML above is fully loaded before the script runs.
+    This way, when app.js looks for elements like "card-grid", they exist.
+  -->
+  <script src="app.js"></script>
+
+</body>
+</html>
